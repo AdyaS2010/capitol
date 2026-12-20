@@ -19,7 +19,8 @@ const hackatimeLink = (
 const REQUIREMENTS = [
   {
     title: "Open source it",
-    detail: "Put your project on GitHub, with a README.md that explains what it is and how to run it.",
+    detail:
+      "Put your project on GitHub, with a README.md that explains what it is and how to run it.",
   },
   {
     title: "Enter the Challenge",
@@ -34,8 +35,7 @@ const REQUIREMENTS = [
     title: "Install Hackatime",
     detail: (
       <>
-        {hackatimeLink} tracks the time you spend coding. Add it to your code editor and try it
-        out!
+        {hackatimeLink} tracks the time you spend coding. Add it to your code editor and try it out!
       </>
     ),
   },
@@ -57,14 +57,12 @@ const REQUIREMENTS = [
 export default function Certificate() {
   return (
     <PageShell narrow>
-      <h1 className="t-heading page-paper__title">
-        Hack Club &times; Congressional App Challenge
-      </h1>
+      <h1 className="t-heading page-paper__title">Hack Club &times; Congressional App Challenge</h1>
       <div className="t-lead page-intro">
         <p>
-          For the 2026&ndash;2027 Congressional App Challenge, Hack Club would like to recognise
-          the real winners: anybody who open-sources their project and publishes it for the world
-          to see.
+          For the 2026&ndash;2027 Congressional App Challenge, Hack Club would like to recognise the
+          real winners: anybody who open-sources their project and publishes it for the world to
+          see.
         </p>
       </div>
 
@@ -84,7 +82,10 @@ export default function Certificate() {
           ))}
         </ol>
         <div className="btn-row">
-          <a href="https://forms.hackclub.com/congressional_certification" className="btn btn--primary">
+          <a
+            href="https://forms.hackclub.com/congressional_certification"
+            className="btn btn--primary"
+          >
             Submit
             <img src="/collage/arrow-right.svg" alt="" aria-hidden="true" width={12} height={12} />
           </a>

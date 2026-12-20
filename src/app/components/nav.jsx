@@ -45,12 +45,20 @@ export default function Navbar() {
             <img src="/collage/hackclub-flag.svg" alt="Hack Club" />
           </a>
           <img src="/collage/cross.svg" alt="" aria-hidden="true" className="site-nav__cross" />
-          <a href="https://www.congressionalappchallenge.us/" target="_blank" rel="noopener noreferrer">
+          <a
+            href="https://www.congressionalappchallenge.us/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
             <img src="/collage/cac-wordmark.png" alt="Congressional App Challenge" />
           </a>
           <img src="/collage/cross.svg" alt="" aria-hidden="true" className="site-nav__cross" />
           <a href="https://www.middlebury.edu/" target="_blank" rel="noopener noreferrer">
-            <img src="/collage/middlebury.png" alt="Middlebury College" className="site-nav__seal" />
+            <img
+              src="/collage/middlebury.png"
+              alt="Middlebury College"
+              className="site-nav__seal"
+            />
           </a>
         </div>
 

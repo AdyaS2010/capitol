@@ -8,7 +8,12 @@ export const metadata = {
 
 // Printed as one-ink marks, like the row on the homepage.
 const RECOGNIZED_BY = [
-  { name: "Massachusetts Institute of Technology", src: "/collage/logo-mit.png", w: 204.8, h: 48.4 },
+  {
+    name: "Massachusetts Institute of Technology",
+    src: "/collage/logo-mit.png",
+    w: 204.8,
+    h: 48.4,
+  },
   { name: "GitHub", src: "/collage/logo-github.png", w: 204.8, h: 58.6 },
   { name: "Congressional App Challenge", src: "/collage/logo-cac.png", w: 256, h: 51 },
   { name: "Girls Who Code", src: "/collage/logo-gwc.png", w: 144.99, h: 61.03 },
@@ -30,8 +35,8 @@ export default function OverviewPage() {
           <div className="t-lead page-intro">
             <p>
               An award given by Hack Club to any student who publishes and open-sources their
-              Congressional App Challenge project. It&rsquo;s recognised by several institutions
-              and comes with an invite to Capitol.
+              Congressional App Challenge project. It&rsquo;s recognised by several institutions and
+              comes with an invite to Capitol.
             </p>
           </div>
 
@@ -47,7 +52,7 @@ export default function OverviewPage() {
                     width={logo.w}
                     height={logo.h}
                     style={{ "--h": logo.h * 0.8 }}
-                    />
+                  />
                 </li>
               ))}
             </ul>
@@ -77,9 +82,9 @@ export default function OverviewPage() {
           <section className="page-section">
             <h2 className="t-heading">The hackathon</h2>
             <p className="t-body">
-              The certificate also comes with an invitation to Capitol, in Washington D.C. For
-              every hour you work on your Congressional App Challenge project, logged with
-              Hackatime, <strong>$10 is added to your travel stipend</strong>.
+              The certificate also comes with an invitation to Capitol, in Washington D.C. For every
+              hour you work on your Congressional App Challenge project, logged with Hackatime,{" "}
+              <strong>$10 is added to your travel stipend</strong>.
             </p>
             <p className="t-body mt-4">Happy hacking!</p>
           </section>

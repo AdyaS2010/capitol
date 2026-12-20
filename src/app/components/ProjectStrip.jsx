@@ -91,7 +91,9 @@ export default function ProjectStrip() {
     };
 
     // Only drift while the row is on screen.
-    const observer = new IntersectionObserver(([entry]) => (entry.isIntersecting ? start() : stop()));
+    const observer = new IntersectionObserver(([entry]) =>
+      entry.isIntersecting ? start() : stop(),
+    );
     observer.observe(strip);
 
     const onEnter = (e) => e.pointerType === "mouse" && holds.add("hover");

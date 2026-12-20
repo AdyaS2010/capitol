@@ -2,47 +2,40 @@
   "name": "congressional-code-certified",
   "version": "0.1.0",
   "private": true,
-  "packageManager": "pnpm@9.15.0",
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "start": "npx --yes serve@14.2.4 out -l 3000",
-    "lint": "next lint"
+    "start": "bunx serve@14 out -l 3000",
+    "lint": "oxlint",
+    "fmt": "oxfmt",
+    "fmt:check": "oxfmt --check"
   },
   "dependencies": {
     "@mdx-js/loader": "^3.1.1",
     "@mdx-js/react": "^3.1.1",
-    "@next/mdx": "^15.5.25",
-    "@primer/css": "^22.3.0",
-    "autoprefixer": "^10.5.4",
+    "@next/mdx": "^16.5.3",
+    "@primer/css": "^22.3.5",
     "gray-matter": "^4.0.3",
-    "highlight.js": "^11.12.0",
-    "lucide-react": "^0.514.0",
-    "next": "^15.5.25",
-    "postcss": "^8.5.26",
-    "react": "^18.3.1",
-    "react-dom": "^18.3.1",
+    "highlight.js": "^11.13.0",
+    "lucide-react": "^1.94.0",
+    "next": "^16.5.3",
+    "postcss": "^8.5.35",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
     "rehype-highlight": "^7.0.2",
     "rehype-prism-plus": "^2.0.2",
     "remark-gfm": "^4.0.1",
     "remark-prism": "^1.3.6"
   },
   "devDependencies": {
-    "@tailwindcss/postcss": "^4.3.3",
+    "@tailwindcss/postcss": "^4.3.5",
     "@tailwindcss/typography": "^0.5.20",
-    "@types/node": "24.0.10",
-    "@types/react": "^18.3.31",
-    "tailwindcss": "3.4.10",
-    "typescript": "5.8.3"
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "oxfmt": "^0.83.0",
+    "oxlint": "^1.98.0",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^7.1.2"
   },
-  "pnpm": {
-    "overrides": {
-      "react": "^18.3.1",
-      "react-dom": "^18.3.1",
-      "@types/react": "^18.3.12",
-      "postcss": "^8.5.26",
-      "sharp": "^0.35.3",
-      "tar": "^7.5.22"
-    }
-  }
+  "packageManager": "bun@1.5.0"
 }

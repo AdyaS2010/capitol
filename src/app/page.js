@@ -8,7 +8,12 @@ const APPLY_URL = "https://forms.hackclub.com/capitol-apply";
 // Institutions that recognise the certificate, printed as one-ink marks.
 // Width and height are the design's, in px on the 758px column.
 const RECOGNIZED_BY = [
-  { name: "Massachusetts Institute of Technology", src: "/collage/logo-mit.png", w: 204.8, h: 48.4 },
+  {
+    name: "Massachusetts Institute of Technology",
+    src: "/collage/logo-mit.png",
+    w: 204.8,
+    h: 48.4,
+  },
   { name: "GitHub", src: "/collage/logo-github.png", w: 204.8, h: 58.6 },
   { name: "Girls Who Code", src: "/collage/logo-gwc.png", w: 144.99, h: 61.03 },
 ];
@@ -19,20 +24,19 @@ const FAQS = [
     a: (
       <>
         <p>
-          A hackathon is a social coding event where people come together to make projects. The
-          goal is to come up with an idea and build a working prototype in a short amount of time,
+          A hackathon is a social coding event where people come together to make projects. The goal
+          is to come up with an idea and build a working prototype in a short amount of time,
           learning and having fun throughout.
         </p>
         <p>
-          Hack Club has run many hackathons across the world, including a recent {" "}
+          Hack Club has run many hackathons across the world, including a recent{" "}
           <a
             className="link"
             href="https://www.youtube.com/watch?v=dTGFOKblRc4"
             target="_blank"
             rel="noopener noreferrer"
           >
-            200-teen hardware hackathon in
-          Shenzhen, China
+            200-teen hardware hackathon in Shenzhen, China
           </a>
           .
         </p>
@@ -43,8 +47,8 @@ const FAQS = [
     q: "Who can apply?",
     a: (
       <p>
-        Capitol is for high school students ages 13 to 18 who live in the United States. You
-        don't need to participated in the Congressional App Challenge before.
+        Capitol is for high school students ages 13 to 18 who live in the United States. You don't
+        need to participated in the Congressional App Challenge before.
       </p>
     ),
   },
@@ -53,7 +57,8 @@ const FAQS = [
     a: (
       <p>
         Nothing. Capitol is 100% free for teenagers in the United States. We're providing food,
-        merch, and need-based travel stipends so you can build in D.C. without it costing you anything.
+        merch, and need-based travel stipends so you can build in D.C. without it costing you
+        anything.
       </p>
     ),
   },
@@ -61,8 +66,8 @@ const FAQS = [
     q: "When are applications due?",
     a: (
       <p>
-        Applications are due September 24th at 9am EST, and responses go
-        out on a rolling basis, so the sooner you apply, the sooner you hear back.
+        Applications are due September 24th at 9am EST, and responses go out on a rolling basis, so
+        the sooner you apply, the sooner you hear back.
       </p>
     ),
   },
@@ -70,8 +75,8 @@ const FAQS = [
     q: "What if I don't have experience?",
     a: (
       <p>
-        Hack Club Capitol welcomes participants of all skill levels. We'll have workshops throughout the
-        event to help you start building, and mentors who can guide you through the process.
+        Hack Club Capitol welcomes participants of all skill levels. We'll have workshops throughout
+        the event to help you start building, and mentors who can guide you through the process.
       </p>
     ),
   },
@@ -84,11 +89,21 @@ const FAQS = [
     a: (
       <>
         <p>
-          <a className="link" href="https://hackclub.com/" target="_blank" rel="noopener noreferrer">
+          <a
+            className="link"
+            href="https://hackclub.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
             Hack Club
           </a>{" "}
           is a 501(c)(3) non-profit. It's{" "}
-          <a className="link" href="https://hcb.hackclub.com/hq" target="_blank" rel="noopener noreferrer">
+          <a
+            className="link"
+            href="https://hcb.hackclub.com/hq"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
             fiscally transparent
           </a>{" "}
           and supported by donations from GitHub, Michael Dell, and more.
@@ -102,7 +117,9 @@ const FAQS = [
   },
   {
     q: "Is hardware allowed?",
-    a: <p>Yes, but you'll have to bring your own supplies if you want to make a hardware project.</p>,
+    a: (
+      <p>Yes, but you'll have to bring your own supplies if you want to make a hardware project.</p>
+    ),
   },
   {
     q: "What's the certificate?",
@@ -198,7 +215,7 @@ export default function Home() {
           <a
             href="https://www.middlebury.edu/"
             target="_blank"
-            rel="noopener noreferrer" 
+            rel="noopener noreferrer"
             style={{ "--lw": 45.15, "--lh": 49.44 }}
           >
             <img src="/collage/middlebury.png" alt="Middlebury College" />
@@ -210,7 +227,7 @@ export default function Home() {
           <h1 className="t-display hero__capitol-word">Capitol</h1>
           <p className="hero__sub">
             36-hour hackathon in Washington, D.C.
-            <br/>
+            <br />
             October 16th-18th
           </p>
           <div className="hero__cta">
@@ -219,7 +236,6 @@ export default function Home() {
             </a>
           </div>
         </div>
-
       </header>
 
       <Paper className="home-paper">
@@ -230,7 +246,10 @@ export default function Home() {
               1056px wide and drawn at 600, so it stays crisp on any display;
               the intrinsic size is declared so the space is reserved before it
               loads. */}
-          <a src="https://www.congressionalappchallenge.us/" className="flex items-center justify-center">
+          <a
+            src="https://www.congressionalappchallenge.us/"
+            className="flex items-center justify-center"
+          >
             <img
               src="/collage/cac-wordmark.png"
               alt="Congressional App Challenge"
@@ -241,9 +260,9 @@ export default function Home() {
           </a>
           <div className="t-lead my-7">
             <p>
-              Come to Hack Club Capitol, an event in partnership with the Congressional App Challenge
-              and Middlebury College. Over one weekend, you&apos;ll learn to build and publish an
-              open-source app utilizing data to meet your community&apos;s needs.
+              Come to Hack Club Capitol, an event in partnership with the Congressional App
+              Challenge and Middlebury College. Over one weekend, you&apos;ll learn to build and
+              publish an open-source app utilizing data to meet your community&apos;s needs.
             </p>
             <p>
               Travel to Washington D.C., learn from workshops and mentors, and ship an app you can
@@ -256,21 +275,23 @@ export default function Home() {
           </div>
         </section>
 
-          <h2 className="text-[length:clamp(24px,calc((100vw_-_40px)*0.044),38px)] leading-tight text-balance font-bold mb-20">Build a project and get a certificate, recognized by</h2>
-          <ul className="logo-row home-section__content m">
-            {RECOGNIZED_BY.map((logo) => (
-              <li key={logo.name}>
-                <img
-                  className="logo-row__mark ink-mark"
-                  src={logo.src}
-                  alt={logo.name}
-                  width={logo.w}
-                  height={logo.h}
-                  style={{ "--h": logo.h }}
-                  />
-              </li>
-            ))}
-          </ul>
+        <h2 className="text-[clamp(24px,calc((100vw-40px)*0.044),38px)] leading-tight text-balance font-bold mb-20">
+          Build a project and get a certificate, recognized by
+        </h2>
+        <ul className="logo-row home-section__content m">
+          {RECOGNIZED_BY.map((logo) => (
+            <li key={logo.name}>
+              <img
+                className="logo-row__mark ink-mark"
+                src={logo.src}
+                alt={logo.name}
+                width={logo.w}
+                height={logo.h}
+                style={{ "--h": logo.h }}
+              />
+            </li>
+          ))}
+        </ul>
 
         <section className="my-20">
           <h2 className="t-heading">Previous certified projects</h2>

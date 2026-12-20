@@ -5,7 +5,7 @@ The landing site for Capitol, a free 36-hour hackathon in Washington, D.C. run b
 and for the certificate Hack Club gives to any student who open-sources their Congressional App
 Challenge project.
 
-It is a static site: there is no database, no authentication, no API and no server. `pnpm build`
+It is a static site: there is no database, no authentication, no API and no server. `bun run build`
 writes plain files to `out/` that any static host can serve. Applications go to
 `forms.hackclub.com/capitol-apply` and certification requests to
 `forms.hackclub.com/congressional_certification`.
@@ -44,7 +44,8 @@ repo link, open a pull request:
    - For a screenshot, add an image (`.webp` preferred) to `public/gallery/screenshots/` with a
      name that matches `imageSrc`. If you don't have one, use `"/gallery/placeholder.svg"`.
 
-4. **Check it** with `pnpm install && pnpm dev`, then open <http://localhost:3000/gallery>.
+4. **Check it** with `bun install && bun dev`, then open <http://localhost:3000/gallery>.
+   `bun run fmt:check` also fails if `projects.json` is not valid JSON.
 5. **Commit and push** to your fork:
 
    ```bash
@@ -58,21 +59,21 @@ repo link, open a pull request:
 
 ## Tech stack
 
-- [Next.js 15](https://nextjs.org/) (App Router) and React 18
-- Tailwind CSS for utilities; the design system itself is plain CSS in `src/app/globals.css`
+- [Next.js 16](https://nextjs.org/) (App Router) and React 19, installed and run with [Bun](https://bun.sh)
+- Tailwind CSS 4 for utilities; the design system itself is plain CSS in `src/app/globals.css`
 - Self-hosted fonts in `public/fonts` (PT Sans, PT Serif, Canterbury)
 - Guides written in MDX under `guides/`
 
 ## Getting started
 
 ```bash
-pnpm install
-pnpm dev
+bun install
+bun dev
 ```
 
-Then open <http://localhost:3000>. `pnpm build && pnpm start` builds `out/` and serves it locally,
+Then open <http://localhost:3000>. `bun run build && bun start` builds `out/` and serves it locally,
 and `./run.sh` builds it in Docker and serves it with nginx (which also sets the security headers;
-see `nginx.conf`).
+see `nginx.conf`). `bun run lint` runs oxlint and `bun run fmt` formats with oxfmt.
 
 ## Project structure
 

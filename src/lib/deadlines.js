@@ -33,7 +33,7 @@ export function getSeasonProgress(now = new Date()) {
   // full rather than overflowing the dial.
   const countdownPercent = Math.max(
     0,
-    Math.min(100, Math.round((daysLeft / CAC_COUNTDOWN_WINDOW_DAYS) * 100))
+    Math.min(100, Math.round((daysLeft / CAC_COUNTDOWN_WINDOW_DAYS) * 100)),
   );
 
   return { percent, countdownPercent, daysLeft, closed: current >= end };

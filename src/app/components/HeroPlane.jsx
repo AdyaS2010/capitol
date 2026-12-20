@@ -52,8 +52,16 @@ function pose(t) {
   const d = t * t * t;
   const x = a * PATH[0][0] + b * PATH[1][0] + c * PATH[2][0] + d * PATH[3][0];
   const y = a * PATH[0][1] + b * PATH[1][1] + c * PATH[2][1] + d * PATH[3][1];
-  const dx = 3 * (u * u * (PATH[1][0] - PATH[0][0]) + 2 * u * t * (PATH[2][0] - PATH[1][0]) + t * t * (PATH[3][0] - PATH[2][0]));
-  const dy = 3 * (u * u * (PATH[1][1] - PATH[0][1]) + 2 * u * t * (PATH[2][1] - PATH[1][1]) + t * t * (PATH[3][1] - PATH[2][1]));
+  const dx =
+    3 *
+    (u * u * (PATH[1][0] - PATH[0][0]) +
+      2 * u * t * (PATH[2][0] - PATH[1][0]) +
+      t * t * (PATH[3][0] - PATH[2][0]));
+  const dy =
+    3 *
+    (u * u * (PATH[1][1] - PATH[0][1]) +
+      2 * u * t * (PATH[2][1] - PATH[1][1]) +
+      t * t * (PATH[3][1] - PATH[2][1]));
   const climb = (Math.atan2(-dy, dx) * 180) / Math.PI;
   return { fx: x - PATH[0][0], fy: y - PATH[0][1], fr: PITCH - climb };
 }
@@ -75,8 +83,7 @@ export default function HeroPlane() {
     let frame = 0;
     let last = 0;
 
-    const progress = () =>
-      Math.min(Math.max(window.scrollY / (hero.offsetHeight * FLIGHT), 0), 1);
+    const progress = () => Math.min(Math.max(window.scrollY / (hero.offsetHeight * FLIGHT), 0), 1);
 
     const place = () => {
       const { fx, fy, fr } = pose(t);

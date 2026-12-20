@@ -14,8 +14,8 @@ export default function GalleryPage() {
       <h1 className="t-heading page-paper__title">Certified projects</h1>
       <div className="t-lead page-intro">
         <p>
-          {projects.length} projects from Congressional App Challenge participants, open-sourced
-          and certified by Hack Club.
+          {projects.length} projects from Congressional App Challenge participants, open-sourced and
+          certified by Hack Club.
         </p>
       </div>
 

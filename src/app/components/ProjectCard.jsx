@@ -28,7 +28,11 @@ export default function ProjectCard({ project, priority = false }) {
         {githubUsername ? (
           <>
             Built by{" "}
-            <a href={`https://github.com/${githubUsername}`} target="_blank" rel="noopener noreferrer">
+            <a
+              href={`https://github.com/${githubUsername}`}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
               @{githubUsername}
             </a>{" "}
             for the Congressional App Challenge and certified by Hack Club.

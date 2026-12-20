@@ -13,7 +13,8 @@ const SECTIONS = [
     cards: [
       {
         name: "What the certificate is",
-        summary: "What you get, who it's for, and how it relates to the Congressional App Challenge.",
+        summary:
+          "What you get, who it's for, and how it relates to the Congressional App Challenge.",
         minutes: 2,
         body: [
           "The Congressional App Challenge is run by the U.S. House of Representatives. Every congressional district picks its own winners, so you're judged against students in your district rather than the whole country.",
@@ -54,12 +55,13 @@ const SECTIONS = [
         body: [
           "A reviewer opens your repository first. If the README doesn't explain what the project is within a few lines, everything after that is harder.",
           "Cover, in order: what it does in one sentence, a screenshot or GIF, how to run it locally, what it's built with, and what you'd do next.",
-          "Write the run instructions as if you're on a fresh machine. \"npm install && npm run dev\" is fine. \"Set up the environment\" is not.",
+          'Write the run instructions as if you\'re on a fresh machine. "npm install && npm run dev" is fine. "Set up the environment" is not.',
         ],
       },
       {
         name: "Your repository, and why it decides everything",
-        summary: "Public, complete, licensed, and documented. This is what gets you certified or sent back.",
+        summary:
+          "Public, complete, licensed, and documented. This is what gets you certified or sent back.",
         minutes: 5,
         body: [
           "This is the single thing most likely to get a submission sent back. The repository is your submission. A reviewer judges what they can open, read, and run. A link to an empty repo, a private repo, or a single zip commit does not pass.",
@@ -67,7 +69,7 @@ const SECTIONS = [
           "It must contain the actual, complete source code: everything needed to build and run the project. Not a subset, not a screenshot of code, not a link to a Google Drive folder. If you built it, it goes in the repo: source files, config, assets, schema, firmware, sketches, wiring diagrams, CAD files.",
           "It needs a README that explains what the project is, shows it (screenshot or GIF), and gives exact steps to run it from scratch. See the README card above.",
           "It needs a LICENSE file. MIT is one click on GitHub. Open sourcing is a requirement of this award, and a repo with no license technically isn't open source at all.",
-          "It needs real commit history that shows the work happening over time. One giant \"initial commit\" containing a finished project is the most common thing that makes a submission impossible to verify.",
+          'It needs real commit history that shows the work happening over time. One giant "initial commit" containing a finished project is the most common thing that makes a submission impossible to verify.',
           "It must not contain secrets: API keys, .env files, database URLs, service account JSON, tokens. Check before you make it public. If a key was ever committed, rotate it, because deleting the file does not remove it from git history.",
           "Rule of thumb: hand the link to someone who has never seen your project. If they can't understand what it is and get it running without asking you a question, it isn't ready.",
         ],
@@ -77,7 +79,7 @@ const SECTIONS = [
         summary: "Why a long commit history helps you more than one big upload.",
         minutes: 2,
         body: [
-          "Commit as you go, in small pieces, with messages that say what changed. \"Fix login redirect loop\" tells a story; \"update\" and \"final version 3\" don't.",
+          'Commit as you go, in small pieces, with messages that say what changed. "Fix login redirect loop" tells a story; "update" and "final version 3" don\'t.',
           "This matters more than it sounds. Your commit history is the evidence that you built the project yourself, which is the thing a reviewer is actually assessing.",
           "Uploading a finished folder in a single commit is the most common thing that makes a submission hard to verify.",
         ],
@@ -170,7 +172,7 @@ function ResourceCard({ card }) {
       <a
         href={card.href}
         {...(card.external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
-        className="box group flex items-start justify-between gap-4 no-underline transition-colors hover:bg-ink/[0.04]"
+        className="box group flex items-start justify-between gap-4 no-underline transition-colors hover:bg-ink/4"
       >
         <span className="min-w-0">
           <span className="box__title block">
@@ -297,7 +299,12 @@ export default function ResourcesPage() {
           shipped a project.
         </p>
         <div className="btn-row">
-          <a href="https://hackclub.com/slack" target="_blank" rel="noopener noreferrer" className="btn btn--primary">
+          <a
+            href="https://hackclub.com/slack"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="btn btn--primary"
+          >
             Join the Slack
           </a>
           <a href="/faq" className="btn btn--ghost">

@@ -58,8 +58,8 @@ export default function Footer() {
       </div>
 
       <p className="site-footer__legal">
-        © 2026 Hack&nbsp;Club, a 501(c)(3) nonprofit (EIN: 81-2908499). Made with love by
-        teenagers, for teenagers.
+        © 2026 Hack&nbsp;Club, a 501(c)(3) nonprofit (EIN: 81-2908499). Made with love by teenagers,
+        for teenagers.
       </p>
     </footer>
   );

@@ -79,7 +79,12 @@ export default function FAQPage() {
           <a href="/resources" className="btn btn--primary">
             Read the guides
           </a>
-          <a href="https://hackclub.com/slack" target="_blank" rel="noopener noreferrer" className="btn btn--ghost">
+          <a
+            href="https://hackclub.com/slack"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="btn btn--ghost"
+          >
             Ask on Slack
           </a>
         </div>

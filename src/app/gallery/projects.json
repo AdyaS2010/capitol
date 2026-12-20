@@ -1,5 +1,5 @@
 [
-    {
+  {
     "recordId": "zvythrox67-citeverity",
     "projectName": "CiteVerity",
     "demoUrl": "https://citeverity.netlify.app/",
@@ -9,7 +9,7 @@
   },
 
   {
-   "recordId": "<Philipe-Pajishvili>-<Lumen-Website>",
+    "recordId": "<Philipe-Pajishvili>-<Lumen-Website>",
     "projectName": "Lumen",
     "demoUrl": "philipe-pajishvili.github.io/Lumen-Website/",
     "codeUrl": "https://github.com/Philipe-Pajishvili/Lumen-Website",
@@ -1655,14 +1655,14 @@
     "codeUrl": "https://github.com/studyloops37238/mediTrack",
     "githubUsername": "studyloops37238",
     "imageSrc": "/gallery/screenshots/recGMWzedvoALJ3Wb.webp"
-  }, 
+  },
   {
-  "recordId": "shloktripathi123-civiclens",
-  "projectName": "Civic Lens",
-  "demoUrl": "https://civic-lens-web.reachshlok.workers.dev",
-  "codeUrl": "https://github.com/shloktripathi123/CivicLens",
-  "githubUsername": "shloktripathi123",
-  "imageSrc": "/gallery/screenshots/shloktripathi123-civiclens.png"
+    "recordId": "shloktripathi123-civiclens",
+    "projectName": "Civic Lens",
+    "demoUrl": "https://civic-lens-web.reachshlok.workers.dev",
+    "codeUrl": "https://github.com/shloktripathi123/CivicLens",
+    "githubUsername": "shloktripathi123",
+    "imageSrc": "/gallery/screenshots/shloktripathi123-civiclens.png"
   },
   {
     "recordId": "SnowyLemon-orion-target-scanner",
@@ -1689,12 +1689,12 @@
     "imageSrc": "/gallery/screenshots/Screenshot 2026-08-01 224946.webp"
   },
   {
-    "recordId":"inweather1ng-do-the-salmon-like-my-creek",
-    "projectName":"Do the Salmon Like My Creek?",
-    "demoUrl":"https://dothesalmonlikemycreek.streamlit.app",
-    "codeUrl":"https://github.com/inweather1ng/Do_the_Salmon_Like_My_Creek",
-    "githubUsername":"inweather1ng",
-    "imageSrc":"/gallery/screenshots/inweather1ng-do-the-salmon-like-my-creek.webp"
+    "recordId": "inweather1ng-do-the-salmon-like-my-creek",
+    "projectName": "Do the Salmon Like My Creek?",
+    "demoUrl": "https://dothesalmonlikemycreek.streamlit.app",
+    "codeUrl": "https://github.com/inweather1ng/Do_the_Salmon_Like_My_Creek",
+    "githubUsername": "inweather1ng",
+    "imageSrc": "/gallery/screenshots/inweather1ng-do-the-salmon-like-my-creek.webp"
   },
   {
     "recordId": "honorspreplab-farmer-daily",
@@ -1750,7 +1750,7 @@
     "demoUrl": "https://github.com/guptaronav/Sideline/releases/tag/v0.1.0",
     "codeUrl": "https://github.com/guptaronav/Sideline",
     "githubUsername": "guptaronav",
-    "imageSrc": "/gallery/screenshots/guptaronav-sideline.webp"/
+    "imageSrc": "/gallery/screenshots/guptaronav-sideline.webp"
   },
   {
     "recordId": "Ethan-Explorer-Inkwell-AI",
@@ -1759,9 +1759,9 @@
     "codeUrl": "https://github.com/Ethan-Explorer/Ethan-Cheng-Congressional-App-Challenge-Inkwell-AI",
     "githubUsername": "Ethan-Explorer",
     "imageSrc": "/gallery/screenshots/Ethan-Explorer-Inkwell-AI.webp"
-    "recordId": "techiebirb-forkcast",
   },
   {
+    "recordId": "techiebirb-forkcast",
     "projectName": "Forkcast",
     "demoUrl": "https://github.com/techiebirb/Forkcast/releases/latest",
     "codeUrl": "https://github.com/techiebirb/Forkcast",
@@ -1861,7 +1861,7 @@
     "projectName": "FocusWeaver",
     "demoUrl": "https://github.com/PeterBohan/FocusWeaver/releases/tag/v1.0.0",
     "codeUrl": "https://github.com/PeterBohan/FocusWeaver",
-    "githubUsername": "PeterBohan",
+    "githubUsername": "PeterBohan"
   },
   {
     "recordId": "b1j2754-polaris",
@@ -1886,8 +1886,8 @@
     "codeUrl": "https://github.com/TheBannanaToldMe/quantum-dice",
     "githubUsername": "TheBannanaToldMe",
     "imageSrc": "/gallery/screenshots/TheBannanaToldMe-quantum-dice.webp"
-   },  
-   {
+  },
+  {
     "recordId": "wub796-gridevac-ai",
     "projectName": "GridEvac AI",
     "demoUrl": "https://grid-evac-ai.vercel.app",
@@ -1916,7 +1916,7 @@
     "projectName": "HackProof",
     "demoUrl": "https://hackproof-tau.vercel.app/",
     "codeUrl": "https://github.com/snog1105/Cybersecurity-Educational-Website",
-    "githubUsername": "snog1105",
+    "githubUsername": "snog1105"
   },
   {
     "recordId": "sadiehertzig-facade",
@@ -2031,12 +2031,12 @@
     "imageSrc": "/gallery/placeholder.svg"
   },
   {
-    "recordId": "daveneuroresearch-del-motormind", 
-    "projectName": "MotorMind", 
-    "demoUrl": "https://www.youtube.com/watch?v=HTSukJsmGYg", 
-    "codeUrl": "https://github.com/daveneuroresearch-del/MotorMind", 
-    "githubUsername": "daveneuroresearch-del", 
-    "imageSrc": "/gallery/placeholder.svg",
+    "recordId": "daveneuroresearch-del-motormind",
+    "projectName": "MotorMind",
+    "demoUrl": "https://www.youtube.com/watch?v=HTSukJsmGYg",
+    "codeUrl": "https://github.com/daveneuroresearch-del/MotorMind",
+    "githubUsername": "daveneuroresearch-del",
+    "imageSrc": "/gallery/placeholder.svg"
   },
   {
     "recordId": "jasperwchen-domapus",
@@ -2055,7 +2055,7 @@
     "imageSrc": "/gallery/screenshots/aksharabharath-marketkey.webp"
   },
   {
-      "recordId": "",
+    "recordId": "",
     "projectName": "Meditrack",
     "demoUrl": "ttps://amna8977.github.io/sunsmart",
     "codeUrl": "https://github.com/amna8977/sunsmart",
@@ -2095,12 +2095,12 @@
     "imageSrc": "/gallery/screenshots/Gemaster4975955-USCCRF.webp"
   },
   {
-  "recordId": "sgohils-flowlab",
-  "projectName": "Flowlab",
-  "demoUrl": "https://flowlab1.vercel.app/",
-  "codeUrl": "https://github.com/sgohils/FLOWLAB",
-  "githubUsername": "sgohils",
-  "imageSrc": "/gallery/screenshots/sgohils-flowlab.webp"
+    "recordId": "sgohils-flowlab",
+    "projectName": "Flowlab",
+    "demoUrl": "https://flowlab1.vercel.app/",
+    "codeUrl": "https://github.com/sgohils/FLOWLAB",
+    "githubUsername": "sgohils",
+    "imageSrc": "/gallery/screenshots/sgohils-flowlab.webp"
   },
   {
     "recordId": "shumonkeyy-breadcrumbs-temp",
@@ -2127,12 +2127,12 @@
     "imageSrc": "/gallery/placeholder.svg"
   },
   {
-  "recordId": "srabon-mia-Curriculize",
-  "projectName": "Curriculize",
-  "demoUrl": "https://www.curriculize.org/",
-  "codeUrl": "https://github.com/srabon-mia/Curriculize",
-  "githubUsername": "srabon-mia",
-  "imageSrc": "/gallery/screenshots/srabon-mia-Curriculize.webp"
+    "recordId": "srabon-mia-Curriculize",
+    "projectName": "Curriculize",
+    "demoUrl": "https://www.curriculize.org/",
+    "codeUrl": "https://github.com/srabon-mia/Curriculize",
+    "githubUsername": "srabon-mia",
+    "imageSrc": "/gallery/screenshots/srabon-mia-Curriculize.webp"
   },
   {
     "recordId": "tejgluth-leptotrials",
@@ -2205,7 +2205,7 @@
     "codeUrl": "https://github.com/TheSalzu/Hotshot-OpenSource",
     "githubUsername": "TheSalzu",
     "imageSrc": "/gallery/screenshots/TheSalzu-hotshot.webp"
-  }, 
+  },
   {
     "recordId": "hipernit-wildfireready",
     "projectName": "WildfireReady",
@@ -2215,12 +2215,12 @@
     "imageSrc": "/gallery/screenshots/hipernit-wildfireready.webp"
   },
   {
-  "recordId": "lyonmathprep-repquest",
-  "projectName": "RepQuest",
-  "demoUrl": "https://lyonmathprep.github.io/repquest/",
-  "codeUrl": "https://github.com/LyonMathPrep/repquest",
-  "githubUsername": "LyonMathPrep",
-  "imageSrc": "/gallery/placeholder.svg"
+    "recordId": "lyonmathprep-repquest",
+    "projectName": "RepQuest",
+    "demoUrl": "https://lyonmathprep.github.io/repquest/",
+    "codeUrl": "https://github.com/LyonMathPrep/repquest",
+    "githubUsername": "LyonMathPrep",
+    "imageSrc": "/gallery/placeholder.svg"
   },
   {
     "recordId": "abhigyankumarpathak-focus",
@@ -2229,11 +2229,5 @@
     "codeUrl": "https://github.com/abhigyankumarpathak/your-app",
     "githubUsername": "abhigyankumarpathak",
     "imageSrc": "/gallery/screenshots/abhigyankumarpathak-focus.webp"
-    "recordId": "lyonmathprep-repquest",
-    "projectName": "RepQuest",
-    "demoUrl": "https://lyonmathprep.github.io/repquest/",
-    "codeUrl": "https://github.com/LyonMathPrep/repquest",
-    "githubUsername": "LyonMathPrep",
-    "imageSrc": "/gallery/placeholder.svg"
   }
 ]
